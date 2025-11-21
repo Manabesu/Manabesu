@@ -17,11 +17,8 @@
 * **💬 Talk me about:** Maths
 * **⚡ Fun fact:** I am a good philosopher imo, you can ask me anything and I will gladly shatter all of your beliefs :)
 -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-Languages I know:
-- C
-- Python (Learning)
-- Javascript (Learning)
-- Svelte (JS FW) (Learning)
+Learning:
+[![My Skills](https://skillicons.dev/icons?i=c,python,java,js,svelte,linux,github)](https://skillicons.dev)
 
 
 Bucket List:
@@ -30,11 +27,6 @@ Bucket List:
 - Writing a groundbreaking research paper.
 - Writing a novel.
 - Drawing illustrations.
-- Getting a 911.
+- Getting a C4 GTS.
 
-
-<div align='center' markdown="1">
-<p style="width:100%"><img align="center" src="https://github-readme-stats.vercel.app/api?username=manabesu&show_icons=true&locale=en" alt="manabesu" /></p>
-<p style="width:100%"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=manabesu&show_icons=true&locale=en&layout=compact" alt="manabesu" /></p>
-</div>
  
