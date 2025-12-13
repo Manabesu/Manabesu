@@ -38,11 +38,11 @@
 </p>
 
 Bucket List:
-- Creating a personal AI assistant capable to interacting with every part of my life.
-- Creating Artificial consciousness :P
-- Writing a groundbreaking research paper.
-- Writing a novel.
-- Drawing illustrations.
-- Getting a C4 GTS.
+- Create a personal AI assistant capable to interacting with every part of my life.
+- Create Artificial consciousness :P
+- Write a research paper.
+- Write a novel.
+- Draw an illustration.
+- Get a C4 GTS.
 
  
