@@ -11,6 +11,9 @@
 <p align="center">I am a freshman undergraduate student. I aspire to be a valuable resource in society; help develop software to improve experience of others. Being pragmatic by nature, I inhabit an up help desire and straight forward outlook. As a self-proclaimed lifelong learner, I believe in constant learning and exploring new things; wish to travel the world and try every cuisine. I love maths the most. I want to know more about quantum mechanics.
 </p>
 
+<a href="mailto:manabendra.edu@gmail.com"><img src="https://img.shields.io/badge/Mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="" srcset=""></a>
+
+
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 * **I’m currently learning:** CS, Mathematics, Languages
   <!--**I’m looking to collaborate on:** Learning-->
