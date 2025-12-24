@@ -23,15 +23,14 @@
 
 <h2 align="center">Tools</h2><p>
 <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white" alt="c" srcset=""></a>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="python" srcset=""></a>
-<img src="https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=&logoColor=white" alt="java" srcset=""></a>
-<img src="https://img.shields.io/badge/JS-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white" alt="js" srcset=""></a>
+<!-- <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="python" srcset=""></a>
+<img src="https://img.shields.io/badge/Java-000000?style=for-the-badge&logo=&logoColor=white" alt="java" srcset=""></a> 
+<img src="https://img.shields.io/badge/JS-F7DF1E?style=for-the-badge&logo=javascript&logoColor=white" alt="js" srcset=""></a>-->
 <img src="https://img.shields.io/badge/Svelte-FF3E00?style=for-the-badge&logo=svelte&logoColor=white" alt="svelte" srcset=""></a>
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="git" srcset=""></a>
 <img src="https://img.shields.io/badge/Shell-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="bash" srcset=""></a>
 <img src="https://img.shields.io/badge/Github-181717?style=for-the-badge&logo=github&logoColor=white" alt="github" srcset=""></a>
 <img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="html" srcset=""></a>
-<img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white" alt="md" srcset=""></a>
 </p>
 
 <h2 align="center">Platforms</h2><p>
