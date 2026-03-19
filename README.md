@@ -30,7 +30,8 @@
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="git" srcset=""></a>
 <img src="https://img.shields.io/badge/Shell-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="bash" srcset=""></a>
 <img src="https://img.shields.io/badge/Github-181717?style=for-the-badge&logo=github&logoColor=white" alt="github" srcset=""></a>
-<!--<img src="https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="html" srcset=""></a>-->
+<img src="https://img.shields.io/badge/Gemini-886FBF?style=for-the-badge&logo=googlegemini&logoColor=fff" alt="ai" srcset=""></a>
+<img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="claude" srcset=""></a>
 </p>
 
 <h2 align="center">Platforms</h2><p>
@@ -40,7 +41,7 @@
 </p>
 
 Bucket List:
-- Create a personal AI assistant capable to interacting with every part of my life.
+- Create a personal AI assistant capable of interacting with every part of my life.
 - Create Artificial consciousness :P
 - Write a research paper.
 - Write a novel.
