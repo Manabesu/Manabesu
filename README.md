@@ -8,7 +8,7 @@
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=manabesu&label=Profile%20views&color=00ddc0&style=flat-square" alt="manabesu" /> </p>
 
-<p align="center">I am a freshman undergraduate student. I aspire to be a valuable resource in society; help develop software to improve experience of others. Being pragmatic by nature, I inhabit an up help desire and straight forward outlook. As a self-proclaimed lifelong learner, I believe in constant learning and exploring new things; wish to travel the world and try every cuisine. I love maths the most. I want to know more about quantum mechanics.
+<p align="center">I am a sophomore undergraduate student. I aspire to be a valuable resource in society; help develop software to improve experience of others. Being pragmatic by nature, I inhabit an up help desire and straight forward outlook. As a self-proclaimed lifelong learner, I believe in constant learning and exploring new things; wish to travel the world and try every cuisine. I love maths the most. I want to know more about quantum mechanics.
 </p>
 
 <a href="mailto:manabendra.edu@gmail.com"><img src="https://img.shields.io/badge/Mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="" srcset=""></a>
@@ -40,6 +40,7 @@
  </p>
  <h2>Database</h2><p>
    <img src="https://img.shields.io/badge/Firebase [L]-F5820D?style=for-the-badge&logo=firebase&logoColor=white" alt="firebase" srcset=""></a>
+   <img src="https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white" alt="mysql" srcset=""></a>
  </p>
  <h2>Tools</h2><p>
   <img src="https://img.shields.io/badge/Git [L]-F05032?style=for-the-badge&logo=git&logoColor=white" alt="git" srcset=""></a>
@@ -48,6 +49,8 @@
  <h2>AI Tools</h2><p>
   <img src="https://img.shields.io/badge/Gemini-886FBF?style=for-the-badge&logo=googlegemini&logoColor=fff" alt="ai" srcset=""></a>
   <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="claude" srcset=""></a>
+  <img src="https://img.shields.io/badge/Antigravity-886FBF?style=for-the-badge&logo=App-Antigravity&logoColor=fff" alt="ai" srcset=""></a>
+
 </p>
 <h2>Platforms</h2><p>
 <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=white" alt="linux" srcset=""></a>
