@@ -13,11 +13,11 @@
 <p>
   <em>You can always reach out to me</em><br/><br/>
   <a href="mailto:manabendra.edu@gmail.com"><img src="https://shieldcn.dev/badge/Mail%20Me-EA4335.svg?variant=branded&logo=gmail" alt="Mail Me" /></a>
-  <a href="https://manabesu.pages.dev"><img src="https://shieldcn.dev/badge/Website-FFF700.svg?variant=branded&logo=cloudflarepages" alt="Website" /></a>
-  <a href="https://linkedin.com/in/manabesu"><img src="./assets/linkedin.svg" alt="LinkedIn" /></a>
+  <a href="https://manabesu.pages.dev"><img src="https://shieldcn.dev/badge/Website-FFF700.svg?variant=branded&logo=ri:FaGlobe" alt="Website" /></a>
+  <a href="https://linkedin.com/in/manabesu"><img src="https://shieldcn.dev/badge/LinkedIn-0A66C2.svg?variant=branded&logo=ri:FaLinkedin" alt="LinkedIn" /></a>
   <a href="https://discord.com/users/okaymango5"><img src="https://shieldcn.dev/badge/Discord-5865F2.svg?variant=branded&logo=discord" alt="Discord" /></a>
   <a href="https://mastodon.social/@sm5072"><img src="https://shieldcn.dev/badge/Mastodon-6364FF.svg?variant=branded&logo=mastodon" alt="Mastodon" /></a>
-  <a href="https://twitter.com/Manab_05"><img src="./assets/twitter.svg" alt="Twitter" /></a>
+  <a href="https://twitter.com/Manab_05"><img src="https://shieldcn.dev/badge/Twitter-1DA1F2.svg?variant=branded&logo=ri:FaTwitter" alt="Twitter" /></a>
 </p>
 
 ---
