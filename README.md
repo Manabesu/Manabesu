@@ -1,71 +1,70 @@
-<h2 align="center">Hello there! Manab here</h2>
-<p align='center'>
+<div align="center">
+
+<h2>Hello there! Manab here</h2>
+
+<p>
+  <img src="https://komarev.com/ghpvc/?username=manabesu&label=Profile%20views&color=00ddc0&style=flat-square" alt="Profile views" />
 </p>
-<div align='center'>
- 
+
+<p>
+  I am a sophomore undergraduate student. I want to be a valuable member in society, help improve experience of others. As a self-proclaimed lifelong learner, I believe in constant learning and exploring new things. I wish to travel the world, speak in multiple languages and try every cuisine. I love maths and quantum science.
+</p>
+
+<p>
+  <em>You can always reach out to me</em><br/><br/>
+  <a href="mailto:manabendra.edu@gmail.com"><img src="https://shieldcn.dev/badge/Mail%20Me-EA4335.svg?variant=branded&logo=gmail" alt="Mail Me" /></a>
+  <a href="https://manabesu.pages.dev"><img src="https://shieldcn.dev/badge/Website-FFF700.svg?variant=branded&logo=cloudflarepages" alt="Website" /></a>
+  <a href="https://linkedin.com/in/manabesu"><img src="./assets/linkedin.svg" alt="LinkedIn" /></a>
+  <a href="https://discord.com/users/okaymango5"><img src="https://shieldcn.dev/badge/Discord-5865F2.svg?variant=branded&logo=discord" alt="Discord" /></a>
+  <a href="https://mastodon.social/@sm5072"><img src="https://shieldcn.dev/badge/Mastodon-6364FF.svg?variant=branded&logo=mastodon" alt="Mastodon" /></a>
+  <a href="https://twitter.com/Manab_05"><img src="./assets/twitter.svg" alt="Twitter" /></a>
+</p>
+
+---
+
+<p align="left">
+  <strong>Currently learning:</strong> CS, Maths, Quantum Sci, <del>GenAI</del> AI<br/>
+  <strong>Looking to collaborate on:</strong> Anything<br/>
+  <strong>Talk to me about:</strong> Anything<br/>
+  <strong>Fun fact:</strong> I am a good <del>philosopher</del> overthinker imo, ask me anything and I will gladly shatter all of your beliefs :)
+</p>
+
+---
+
+<h2>My Skillset for SWE</h2>
+
+<h3>Languages</h3>
+<p>
+  <img src="https://shieldcn.dev/badge/C-A8B9CC.svg?variant=branded&logo=c" alt="C" />
+  <img src="https://shieldcn.dev/badge/C%2B%2B%20%5BL%5D-00599C.svg?variant=branded&logo=cplusplus" alt="C++" />
+  <img src="https://shieldcn.dev/badge/Python%20%5BL%5D-3776AB.svg?variant=branded&logo=python" alt="Python" />
+  <img src="https://shieldcn.dev/badge/Java%20%5BL%5D-000000.svg?variant=branded&logo=openjdk" alt="Java" />
+  <img src="https://shieldcn.dev/badge/JS%20%5BL%5D-323330.svg?variant=branded&logo=javascript" alt="JavaScript" />
+  <img src="https://shieldcn.dev/badge/TS%20%5BL%5D-3178C6.svg?variant=branded&logo=typescript" alt="TypeScript" />
+</p>
+
+<h3>Web & Databases</h3>
+<p>
+  <img src="https://shieldcn.dev/badge/SvelteKit%20%5BL%5D-FF3E00.svg?variant=branded&logo=svelte" alt="SvelteKit" />
+  <img src="https://shieldcn.dev/badge/React%20%5BL%5D-61DBFB.svg?variant=branded&logo=react" alt="React" />
+  <img src="https://shieldcn.dev/badge/Flask%20%5BL%5D-000000.svg?variant=branded&logo=flask" alt="Flask" />
+  <img src="https://shieldcn.dev/badge/Firebase%20%5BL%5D-F5820D.svg?variant=branded&logo=firebase" alt="Firebase" />
+  <img src="https://shieldcn.dev/badge/SQL%20%5BL%5D-003B57.svg?variant=branded&logo=PostgreSQL" alt="SQL" />
+</p>
+
+<h3>DevOps & Systems</h3>
+<p>
+  <img src="https://shieldcn.dev/badge/Linux-FCC624.svg?variant=branded&logo=linux" alt="Linux" />
+  <img src="https://shieldcn.dev/badge/Bash-4EAA25.svg?variant=branded&logo=gnubash" alt="Bash" />
+  <img src="https://shieldcn.dev/badge/Docker%20%5BL%5D-0DB7ED.svg?variant=branded&logo=docker" alt="Docker" />
+  <img src="https://shieldcn.dev/badge/Git-F05032.svg?variant=branded&logo=git" alt="Git" />
+</p>
+
+<h3>AI Tools</h3>
+<p>
+  <img src="https://shieldcn.dev/badge/Claude-D97757.svg?variant=branded&logo=claude" alt="Claude" />
+  <img src="https://shieldcn.dev/badge/Antigravity-886FBF.svg?variant=branded&logo=googlegemini" alt="Antigravity" />
+</p>
+
 
 </div>
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=manabesu&label=Profile%20views&color=00ddc0&style=flat-square" alt="manabesu" /> </p>
-
-<p align="center">I am a sophomore undergraduate student. I want to be a valuable member in society, help improve experience of others. As a self-proclaimed lifelong learner, I believe in constant learning and exploring new things. I wish to travel the world, speak in multiple languages and try every cuisine. I love maths and quantum science.
-</p>
-
-
-> You can always reach out to me
-
-<a href="mailto:manabendra.edu@gmail.com"><img src="https://img.shields.io/badge/Mail Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="mail me" srcset=""></a>
-
-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-* **I’m currently learning:** CS, Maths, Quantum Sci, ~~GenAI~~ AI
-* **I’m looking to collaborate on:** Anything
-* **Talk me about:** Anything 
-* **Fun fact:** I am a good ~~philosopher~~ overthinker imo, ask me anything and I will gladly shatter all of your beliefs :)
------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-
-<h1>My Skillset for SWE</h1>
- <h2>Languages</h2><p>
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=white" alt="c" srcset=""></a>
-  <img src="https://img.shields.io/badge/C++ [L]-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="cpp" srcset=""></a>
-  <img src="https://img.shields.io/badge/Python [L]-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="python" srcset=""></a>
-  <img src="https://img.shields.io/badge/Java [L]-000000?style=for-the-badge&logo=&logoColor=white" alt="java" srcset=""></a>
-  <img src="https://img.shields.io/badge/JS [L]-323330?style=for-the-badge&logo=javascript&logoColor=white" alt="JS" srcset=""></a>
-  <img src="https://img.shields.io/badge/TS [L]-3178C6?style=for-the-badge&logo=typescript&logoColor=white" alt="ts" srcset=""></a>
- </p>
- <h2>Web Dev</h2><p>
-  <img src="https://img.shields.io/badge/Sveltekit [L]-FF3E00?style=for-the-badge&logo=svelte&logoColor=white" alt="svelte" srcset=""></a>
-  <img src="https://img.shields.io/badge/React [L]-61DBFB?style=for-the-badge&logo=react&logoColor=white" alt="svelte" srcset=""></a>
- </p>
- <h2>Backend</h2><p>
-  <img src="https://img.shields.io/badge/Flask [L]-000000?style=for-the-badge&logo=flask&logoColor=white" alt="flask" srcset=""></a>
- </p>
- <h2>DevOps & Cloud</h2><p>
-   <img src="https://img.shields.io/badge/Bash [L]-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="bash" srcset=""></a>
-   <img src="https://img.shields.io/badge/Docker [L]-0DB7ED?style=for-the-badge&logo=docker&logoColor=white" alt="docker" srcset=""></a>
-   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="git" srcset=""></a>
- </p>
- <h2>Database</h2><p>
-   <img src="https://img.shields.io/badge/Firebase [L]-F5820D?style=for-the-badge&logo=firebase&logoColor=white" alt="firebase" srcset=""></a>
-   <img src="https://img.shields.io/badge/SQL [L]-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="sqlite" srcset=""></a>
- </p>
- <h2>AI Tools</h2><p>
-  <img src="https://img.shields.io/badge/Gemini-886FBF?style=for-the-badge&logo=googlegemini&logoColor=fff" alt="ai" srcset=""></a>
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="claude" srcset=""></a>
-  <img src="https://img.shields.io/badge/Antigravity-886FBF?style=for-the-badge&logo=googlegemini&logoColor=fff" alt="agy" srcset=""></a>
-
-</p>
-<h2>Platforms</h2><p>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=white" alt="linux" srcset=""></a>
-</p>
-
-------------------------------------------------------------------------------------------------------------------------------------------------------------------------
-
-Bucket List for life:
-- Create a personal AI assistant capable of interacting with every part of my life.
-- Create Artificial Consciousness :P
-- Write a good research paper.
-- Write a good novel.
-- Draw a good illustration.
-- Get a C4 GTS.
-
- 
